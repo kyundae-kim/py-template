@@ -10,3 +10,7 @@ dependencies = []
 dev = [
     "pytest-asyncio>=1.4.0",
 ]
+
+[tool.setuptools.packages.find]
+include = ["docmesh_py_core*"]
+exclude = []
